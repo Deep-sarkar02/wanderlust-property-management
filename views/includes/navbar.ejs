@@ -1,0 +1,30 @@
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/"><i class="fa-solid fa-compass"></i></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="/listings">All Listings</a></li>
+                <li class="nav-item"><a class="nav-link" href="/listings/new">Add New Listing</a></li>
+            </ul>
+
+            <!-- step: 1/3 we will add the sighup , login and the logout -->
+            <ul class="navbar-nav ms-auto"> 
+                <!-- ms-aUTO is  to make them to the right -->
+                 <!-- if the req.user === null then  we will show the login and the signup  -->
+                <% if(!currUser) {  %>
+                <!-- we cannnot access the req.user so we will take help from the res.locals in the p_1.js -->
+                <li class="nav-item"><a class="nav-link" href="/signup">Signup</a></li>
+                <li class="nav-item"><a class="nav-link" href="/login">Log in</a></li>
+                <% } %>
+
+                <% if(currUser) { %>
+                <li class="nav-item"><a class="nav-link" href="/logout">Log out</a></li>
+                <% } %>
+            </ul>
+        </div>
+    </div>
+</nav>

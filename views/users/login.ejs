@@ -1,0 +1,43 @@
+<!-- step : 2/5 -->
+<% layout("/layouts/boilerplate") %>
+ <div class="row mt-3">
+    <h1 class="col-6 offset-3">Login to Yanzoo</h1>
+    <div class="col-6 offset-3">
+        <form action="/login" method="POST" class="needs-validation" novalidate> 
+            <!-- this will apply bootstrap validation but not the inbuilt validation -->
+            <div class="mb-3">
+          <label for="username" class="form-label">Username:</label>
+          <input 
+            type="text" 
+            name="username" 
+            placeholder="username" 
+            class="form-control" 
+            id="username"
+            required
+          />
+          <div class="invalid-feedback">Please enter a valid username</div>
+          <div class="valid-feedback">Great !!</div>
+
+        </div>
+
+
+
+         
+
+          <div class="mb-3">
+          <label for="password" class="form-label">password:</label>
+          <input 
+            type="password" 
+            name="password"
+           
+            class="form-control" 
+            id="password"
+            required
+          />
+          
+
+        </div>
+        <button class="btn btn-success">Login</button>
+        </form>
+    </div>
+</div>

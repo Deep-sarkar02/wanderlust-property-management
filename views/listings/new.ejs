@@ -1,0 +1,93 @@
+<% layout("/layouts/boilerplate") %>
+
+<div class="container">
+  <div class="row mt-3">
+    <div class="col-8 offset-2">
+      <h3>Create New Listing</h3>
+      <!-- step : 1/4 -->
+      <form action="/listings" method="POST" class="needs-validation" novalidate enctype="multipart/form-data">
+        <div class="mb-3">
+          <label for="title" class="form-label">Title:</label>
+          <input 
+            type="text" 
+            name="title" 
+            placeholder="Enter the title" 
+            class="form-control" 
+            required
+          />
+          <div class="invalid-feedback">Please enter a valid title.</div>
+        </div>
+
+        <div class="mb-3">
+          <label for="description" class="form-label">Description:</label>
+          <input 
+            type="text" 
+            name="description" 
+            placeholder="Enter the description" 
+            class="form-control" 
+            required
+          />
+          <div class="invalid-feedback">Please enter a valid description.</div>
+        </div>
+
+  
+        <!-- image form include -->
+        <div class="mb-3">
+          <label for="image" class="form-label">Upload Image :</label>
+          <input 
+            type="file" 
+            name="image"  
+            class="form-control"
+            required
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="location" class="form-label">Location:</label>
+          <input 
+            type="text" 
+            name="location" 
+            placeholder="Enter the location" 
+            class="form-control" 
+            required
+          />
+          <div class="invalid-feedback">Please enter a valid location.</div>
+        </div>
+
+        <div class="row">
+          <div class="mb-3 col-md-4">
+            <label for="price" class="form-label">Price:</label>
+            <input 
+              type="number" 
+              name="price" 
+              placeholder="Enter the price" 
+              class="form-control" 
+              required
+            />
+            <div class="invalid-feedback">Please enter a valid price.</div>
+          </div>
+          <div class="mb-3 col-md-8">
+            <label for="country" class="form-label">Country:</label>
+            <input 
+              type="text" 
+              name="country" 
+              placeholder="Enter the country" 
+              class="form-control" 
+              required
+            />
+            <div class="invalid-feedback">Please enter a valid country name.</div>
+          </div>
+        </div>
+
+        <button 
+          type="submit" 
+          class="btn btn-dark" 
+          style="background-color: #fe424d !important; border: none;"
+        >
+          Add
+        </button>
+        <br><br>
+      </form>
+    </div>
+  </div>
+</div>

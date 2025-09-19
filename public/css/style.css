@@ -1,0 +1,142 @@
+/*step: -5/1 --> test the css file*/
+body{
+    background-color: pink;
+    display: flex;
+    flex-direction: column;
+    min-width: 100vh;
+}
+/** now in the p_1.js we will do the following  step of 6/1
+
+
+
+
+/*step : 6/2*/
+/*style of navbar*/
+.navbar
+{
+    height:  5rem;
+    background-color: #fff;
+}
+/*now style the nav icon*/
+.fa-compass
+{
+    color: red;
+    font-size: 2rem;
+}
+/*style the button on the navbar*/
+.nav-link
+{
+    color: #222222 !important; /* itis important since it is a bootstrap component so, important means that the styling of css will override the styling of bootstrap*/
+}
+
+
+
+/*step : 4/3*/
+/*stylink the footer*/
+
+
+/*all the styling will be null and all  the color will be black*/
+.f-info-links a
+{
+    text-decoration: none;
+    color: #222222;
+}
+
+/*when we  hover it will show an underline
+*/
+.f-info-links  a:hover
+{
+    text-decoration: underline;
+    
+}
+/*make the parent div of the footer to display flex*/
+.f-info
+{
+    display: flex;
+    height: 8rem;
+    background-color:#ebebeb;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+    text-align: center;
+}
+/* the socaial media and other links will get the width of 100%*/
+.f-info-links ,.f-info-socials,.f-info-brand
+{
+    width: 100%;
+    font-size: 1.2rem;
+    align-items: center;
+    justify-content: center;
+    
+}
+/*all tthe icons will get a margin from the right*/
+.f-info-socials i
+{
+    margin-right: 1rem;
+}
+
+
+
+/************step:-2/5************/
+/*stying for cards*/
+.card
+{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+/*styling for the image in cards*/
+.card-img-top
+{
+    /*border-radius: 2 rem !important;*/
+    width: 100% !important;
+    object-fit: cover !important;
+}
+/*make padding of the text area important*/
+.card-body
+{
+    padding: 0 !important;
+}
+
+.card text p
+{
+    font-weight: 700 !important;
+}
+
+
+
+/*step :3/5 add new font for the cards....*/
+/*change the text*/
+body
+{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    font-optical-sizing: auto !important;
+    /*font-weight: normal !important;*/
+    font-style: normal !important;
+}
+
+
+
+
+
+/*step:-5/5   styling for the anchor tag in the index.ejs*/
+.listing-link
+{
+    text-decoration: none;
+}
+/*when we hove the card we need some kind of effects that is needed ,  it is called overlay effect*/
+
+/*step : -6/5*/
+/*overlay effect*/
+/*now make the changes in styling..*/
+/*we will firstky make the text opacity to the 0 and then on hovering that we will make opacity to 0.2 and  then make the bgc to while*/
+.card-img-overlay
+{
+    opacity: 0;
+}
+.card-img-overlay:hover
+{
+    opacity: 0.1;
+    background-color: #fff;
+}
+
+
